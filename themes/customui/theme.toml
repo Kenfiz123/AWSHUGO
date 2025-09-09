@@ -1,0 +1,5 @@
+name = "customui"
+license = "MIT"
+licenselink = "https://opensource.org/licenses/MIT"
+author = "Assistant"
+min_version = "0.120.0" 

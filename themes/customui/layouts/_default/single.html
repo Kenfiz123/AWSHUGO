@@ -1,0 +1,14 @@
+{{ define "main" }}
+<nav class="breadcrumbs container" aria-label="Breadcrumb">
+  <a href="/">Trang chủ</a> › <a href="/posts/">Bài viết</a> › <span aria-current="page">{{ .Title }}</span>
+</nav>
+<article class="single container">
+  <header class="single-header">
+    <h1>{{ .Title }}</h1>
+    <p class="single-meta">{{ .Date.Format "02/01/2006" }}</p>
+  </header>
+  <div class="single-content">
+    {{ .Content }}
+  </div>
+</article>
+{{ end }} 

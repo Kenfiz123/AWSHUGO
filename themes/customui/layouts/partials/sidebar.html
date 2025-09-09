@@ -1,0 +1,34 @@
+<div class="sidebar-inner">
+  <div class="sidebar-brand">
+    <span class="logo-circle">L</span>
+    <span class="brand-text">LEARN</span>
+  </div>
+  <div class="sidebar-search">
+    <input type="search" placeholder="Tìm kiếm..." aria-label="Tìm kiếm" />
+  </div>
+  {{ $menu := .Site.Menus.main }}
+  {{ if $menu }}
+  <nav class="sidebar-nav" aria-label="Mục lục">
+    <ul class="level root">
+      {{ range $menu }}
+        {{ $hasChildren := gt (len .Children) 0 }}
+        {{ $active := or ($.IsMenuCurrent "main" .) ($.HasMenuCurrent "main" .) }}
+        <li class="item{{ if $hasChildren }} has-children{{ end }}{{ if $active }} active{{ end }}">
+          <a href="{{ .URL }}">{{ .Name }}</a>
+          {{ if $hasChildren }}
+          <ul class="level">
+            {{ range .Children }}
+              <li class="item{{ if $.IsMenuCurrent "main" . }} active{{ end }}"><a href="{{ .URL }}">{{ .Name }}</a></li>
+            {{ end }}
+          </ul>
+          {{ end }}
+        </li>
+      {{ end }}
+    </ul>
+  </nav>
+  {{ end }}
+  <div class="sidebar-more">
+    <button class="btn-outline">GitHub repo</button>
+    <button class="btn-outline">Hugo Documentation</button>
+  </div>
+</div> 

@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.Language.Lang }}">
+  {{ partial "head.html" . }}
+  <body class="site with-sidebar">
+    <div class="layout">
+      <aside class="sidebar">{{ partial "sidebar.html" . }}</aside>
+      <div class="page">
+        {{ partial "header.html" . }}
+        <main id="content" class="site-main" role="main">
+          {{ block "main" . }}{{ end }}
+        </main>
+        {{ partial "footer.html" . }}
+      </div>
+    </div>
+  </body>
+</html> 

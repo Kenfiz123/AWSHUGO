@@ -1,0 +1,43 @@
+baseURL = 'https://example.org/'
+languageCode = 'vi'
+defaultContentLanguage = 'vi'
+title = 'My New Hugo Site'
+theme = 'customui'
+
+[params]
+  description = 'Giao diện Hugo hiện đại, sạch sẽ'
+
+[menu]
+  [[menu.main]]
+    identifier = 'basics'
+    name = '1. Cơ bản'
+    url = '/'
+    weight = 1
+
+  [[menu.main]]
+    parent = 'basics'
+    name = 'Yêu cầu'
+    url = '/#yeu-cau'
+    weight = 10
+  [[menu.main]]
+    parent = 'basics'
+    name = 'Cài đặt'
+    url = '/#cai-dat'
+    weight = 20
+  [[menu.main]]
+    parent = 'basics'
+    name = 'Cấu hình'
+    url = '/#cau-hinh'
+    weight = 30
+
+  [[menu.main]]
+    identifier = 'content'
+    name = '2. Nội dung'
+    url = '/posts/'
+    weight = 2
+
+  [[menu.main]]
+    identifier = 'shortcodes'
+    name = '3. Shortcodes'
+    url = '/#shortcodes'
+    weight = 3
