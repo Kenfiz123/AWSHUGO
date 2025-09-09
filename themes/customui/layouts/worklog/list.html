@@ -1,0 +1,25 @@
+{{ define "main" }}
+<section class="worklog container">
+  <h1 class="hero-title">WORKLOG</h1>
+
+  <div class="intro">
+    <p>On this page, you will need to introduce your worklog. <strong>How</strong> did you complete it? How many weeks did you take to complete the program? <strong>What</strong> did you do in those weeks?</p>
+    <p>Typically, and as a standard, a worklog is carried out over about 3 months (throughout the internship period) with weekly contents as follows:</p>
+  </div>
+
+  <ol class="weeks">
+    {{ $items := slice }}
+    {{ range .Pages }}
+      {{ $n := 0 }}
+      {{ with (findRE "([0-9]+)" .Title 1) }}
+        {{ $n = (index . 0) | int }}
+      {{ end }}
+      {{ $items = $items | append (dict "n" $n "p" .) }}
+    {{ end }}
+    {{ range sort $items "n" }}
+      {{ $p := .p }}
+      <li><a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a></li>
+    {{ end }}
+  </ol>
+</section>
+{{ end }} 

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Worklog on My New Hugo Site</title>
+    <link>http://localhost:1313/worklog/</link>
+    <description>Recent content in Worklog on My New Hugo Site</description>
+    <generator>Hugo</generator>
+    <language>vi</language>
+    <lastBuildDate>Tue, 09 Sep 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/worklog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Week 1 Worklog</title>
+      <link>http://localhost:1313/worklog/week-1/</link>
+      <pubDate>Tue, 09 Sep 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/worklog/week-1/</guid>
+      <description>&lt;p&gt;Nội dung tuần 1.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Week 12 Worklog</title>
+      <link>http://localhost:1313/worklog/week-12/</link>
+      <pubDate>Wed, 19 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/worklog/week-12/</guid>
+      <description>&lt;p&gt;Nội dung tuần 12.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Week 11 Worklog</title>
+      <link>http://localhost:1313/worklog/week-11/</link>
+      <pubDate>Wed, 12 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/worklog/week-11/</guid>
+      <description>&lt;p&gt;Nội dung tuần 11.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Week 10 Worklog</title>
+      <link>http://localhost:1313/worklog/week-10/</link>
+      <pubDate>Wed, 05 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/worklog/week-10/</guid>
+      <description>&lt;p&gt;Nội dung tuần 10.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Week 9 Worklog</title>
+      <link>http://localhost:1313/worklog/week-9/</link>
+      <pubDate>Wed, 26 Feb 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/worklog/week-9/</guid>
+      <description>&lt;p&gt;Nội dung tuần 9.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Week 8 Worklog</title>
+      <link>http://localhost:1313/worklog/week-8/</link>
+      <pubDate>Wed, 19 Feb 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/worklog/week-8/</guid>
+      <description>&lt;p&gt;Nội dung tuần 8.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Week 7 Worklog</title>
+      <link>http://localhost:1313/worklog/week-7/</link>
+      <pubDate>Wed, 12 Feb 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/worklog/week-7/</guid>
+      <description>&lt;p&gt;Nội dung tuần 7.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Week 6 Worklog</title>
+      <link>http://localhost:1313/worklog/week-6/</link>
+      <pubDate>Wed, 05 Feb 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/worklog/week-6/</guid>
+      <description>&lt;p&gt;Nội dung tuần 6.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Week 5 Worklog</title>
+      <link>http://localhost:1313/worklog/week-5/</link>
+      <pubDate>Wed, 29 Jan 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/worklog/week-5/</guid>
+      <description>&lt;p&gt;Nội dung tuần 5.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Week 4 Worklog</title>
+      <link>http://localhost:1313/worklog/week-4/</link>
+      <pubDate>Wed, 22 Jan 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/worklog/week-4/</guid>
+      <description>&lt;p&gt;Nội dung tuần 4.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Week 3 Worklog</title>
+      <link>http://localhost:1313/worklog/week-3/</link>
+      <pubDate>Wed, 15 Jan 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/worklog/week-3/</guid>
+      <description>&lt;p&gt;Nội dung tuần 3.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Week 2 Worklog</title>
+      <link>http://localhost:1313/worklog/week-2/</link>
+      <pubDate>Wed, 08 Jan 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/worklog/week-2/</guid>
+      <description>&lt;p&gt;Nội dung tuần 2.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

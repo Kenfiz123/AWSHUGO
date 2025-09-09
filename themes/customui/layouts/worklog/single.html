@@ -1,0 +1,19 @@
+{{ define "main" }}
+<article class="single container">
+  <header class="single-header">
+    <h1>{{ .Title }}</h1>
+    <p class="single-meta">{{ .Date.Format "02/01/2006" }}</p>
+  </header>
+  <div class="single-content">
+    {{ .Content }}
+  </div>
+  <nav class="pager" aria-label="Pagination">
+    <div>
+      {{ with .PrevInSection }}<a href="{{ .RelPermalink }}">← {{ .Title }}</a>{{ end }}
+    </div>
+    <div style="text-align:right">
+      {{ with .NextInSection }}<a href="{{ .RelPermalink }}">{{ .Title }} →</a>{{ end }}
+    </div>
+  </nav>
+</article>
+{{ end }} 

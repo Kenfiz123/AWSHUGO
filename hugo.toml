@@ -6,38 +6,102 @@ theme = 'customui'
 
 [params]
   description = 'Giao diện Hugo hiện đại, sạch sẽ'
+  [params.student]
+    fullName = 'Nguyen Huu Thanh'
+    phone = '0868489864'
+    email = 'thanhnhse173494@fpt.edu.vn'
+    university = 'FPT University'
+    major = 'Information Technology'
+    class = 'AWS082025'
+    company = 'Amazon Web Services Vietnam Co., Ltd.'
+    position = 'FCJ Cloud Intern'
+    duration = 'From 12/08/2025 to 12/11/2025'
 
 [menu]
   [[menu.main]]
-    identifier = 'basics'
-    name = '1. Cơ bản'
-    url = '/'
+    identifier = 'worklog'
+    name = '1. Worklog'
+    url = '/worklog/'
     weight = 1
 
   [[menu.main]]
-    parent = 'basics'
-    name = 'Yêu cầu'
-    url = '/#yeu-cau'
-    weight = 10
+    parent = 'worklog'
+    name = '1.1. Week 1 Worklog'
+    url = '/worklog/week-1/'
+    weight = 11
   [[menu.main]]
-    parent = 'basics'
-    name = 'Cài đặt'
-    url = '/#cai-dat'
+    parent = 'worklog'
+    name = '1.2. Week 2 Worklog'
+    url = '/worklog/week-2/'
+    weight = 12
+  [[menu.main]]
+    parent = 'worklog'
+    name = '1.3. Week 3 Worklog'
+    url = '/worklog/week-3/'
+    weight = 13
+  [[menu.main]]
+    parent = 'worklog'
+    name = '1.4. Week 4 Worklog'
+    url = '/worklog/week-4/'
+    weight = 14
+  [[menu.main]]
+    parent = 'worklog'
+    name = '1.5. Week 5 Worklog'
+    url = '/worklog/week-5/'
+    weight = 15
+  [[menu.main]]
+    parent = 'worklog'
+    name = '1.6. Week 6 Worklog'
+    url = '/worklog/week-6/'
+    weight = 16
+  [[menu.main]]
+    parent = 'worklog'
+    name = '1.7. Week 7 Worklog'
+    url = '/worklog/week-7/'
+    weight = 17
+  [[menu.main]]
+    parent = 'worklog'
+    name = '1.8. Week 8 Worklog'
+    url = '/worklog/week-8/'
+    weight = 18
+  [[menu.main]]
+    parent = 'worklog'
+    name = '1.9. Week 9 Worklog'
+    url = '/worklog/week-9/'
+    weight = 19
+  [[menu.main]]
+    parent = 'worklog'
+    name = '1.10. Week 10 Worklog'
+    url = '/worklog/week-10/'
     weight = 20
   [[menu.main]]
-    parent = 'basics'
-    name = 'Cấu hình'
-    url = '/#cau-hinh'
-    weight = 30
+    parent = 'worklog'
+    name = '1.11. Week 11 Worklog'
+    url = '/worklog/week-11/'
+    weight = 21
+  [[menu.main]]
+    parent = 'worklog'
+    name = '1.12. Week 12 Worklog'
+    url = '/worklog/week-12/'
+    weight = 22
 
   [[menu.main]]
-    identifier = 'content'
-    name = '2. Nội dung'
-    url = '/posts/'
+    identifier = 'proposal'
+    name = '2. Proposal'
+    url = '/#proposal'
     weight = 2
-
   [[menu.main]]
-    identifier = 'shortcodes'
-    name = '3. Shortcodes'
-    url = '/#shortcodes'
+    identifier = 'translated'
+    name = '3. Translated Blogs'
+    url = '/#translated'
     weight = 3
+  [[menu.main]]
+    identifier = 'events'
+    name = '4. Events Participated'
+    url = '/#events'
+    weight = 4
+  [[menu.main]]
+    identifier = 'workshop'
+    name = '5. Workshop'
+    url = '/#workshop'
+    weight = 5

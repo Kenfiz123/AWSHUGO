@@ -9,7 +9,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Code+Pro:wght@400;600&display=swap" rel="stylesheet">
   
-  <link rel="stylesheet" href="/css/main.min.8ab386ae692dbdb93a891ea0ab2ad2f99b2e16e59e60ee4280c83b998c410cb4.css" integrity="sha256-irOGrmktvbk6iR6gqyrS&#43;ZsuFuWeYO5CgMg7mYxBDLQ=" crossorigin="anonymous">
+  
+    <link rel="stylesheet" href="/css/main.a140a04802fedd98369433210f27ef459a74b229acaf3f13e7396ed2dd893b0a.css" integrity="sha256-oUCgSAL&#43;3Zg2lDMhDyfvRZp0simsrz8T5zlu0t2JOwo=" crossorigin="anonymous">
+  
   
 </head> 
   <body class="site with-sidebar">
@@ -30,15 +32,33 @@
         
         
         <li class="item has-children">
-          <a href="/">1. Cơ bản</a>
+          <a href="/worklog/">1. Worklog</a>
           
           <ul class="level">
             
-              <li class="item"><a href="/#yeu-cau">Yêu cầu</a></li>
+              <li class="item"><a href="/worklog/week-1/">1.1. Week 1 Worklog</a></li>
             
-              <li class="item"><a href="/#cai-dat">Cài đặt</a></li>
+              <li class="item"><a href="/worklog/week-2/">1.2. Week 2 Worklog</a></li>
             
-              <li class="item"><a href="/#cau-hinh">Cấu hình</a></li>
+              <li class="item"><a href="/worklog/week-3/">1.3. Week 3 Worklog</a></li>
+            
+              <li class="item"><a href="/worklog/week-4/">1.4. Week 4 Worklog</a></li>
+            
+              <li class="item"><a href="/worklog/week-5/">1.5. Week 5 Worklog</a></li>
+            
+              <li class="item"><a href="/worklog/week-6/">1.6. Week 6 Worklog</a></li>
+            
+              <li class="item"><a href="/worklog/week-7/">1.7. Week 7 Worklog</a></li>
+            
+              <li class="item"><a href="/worklog/week-8/">1.8. Week 8 Worklog</a></li>
+            
+              <li class="item"><a href="/worklog/week-9/">1.9. Week 9 Worklog</a></li>
+            
+              <li class="item"><a href="/worklog/week-10/">1.10. Week 10 Worklog</a></li>
+            
+              <li class="item"><a href="/worklog/week-11/">1.11. Week 11 Worklog</a></li>
+            
+              <li class="item"><a href="/worklog/week-12/">1.12. Week 12 Worklog</a></li>
             
           </ul>
           
@@ -47,14 +67,28 @@
         
         
         <li class="item">
-          <a href="/posts/">2. Nội dung</a>
+          <a href="/#proposal">2. Proposal</a>
           
         </li>
       
         
         
         <li class="item">
-          <a href="/#shortcodes">3. Shortcodes</a>
+          <a href="/#translated">3. Translated Blogs</a>
+          
+        </li>
+      
+        
+        
+        <li class="item">
+          <a href="/#events">4. Events Participated</a>
+          
+        </li>
+      
+        
+        
+        <li class="item">
+          <a href="/#workshop">5. Workshop</a>
           
         </li>
       
@@ -69,21 +103,40 @@
       <div class="page">
         <header class="site-header">
   <div class="container header-inner">
+    <button class="toggle-sidebar" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
     <a class="brand" href="http://localhost:1313/">My New Hugo Site</a>
     
     <nav class="nav" aria-label="Primary">
       <ul>
         
-        <li><a href="/">1. Cơ bản</a></li>
+        <li><a href="/worklog/">1. Worklog</a></li>
         
-        <li><a href="/posts/">2. Nội dung</a></li>
+        <li><a href="/#proposal">2. Proposal</a></li>
         
-        <li><a href="/#shortcodes">3. Shortcodes</a></li>
+        <li><a href="/#translated">3. Translated Blogs</a></li>
+        
+        <li><a href="/#events">4. Events Participated</a></li>
+        
+        <li><a href="/#workshop">5. Workshop</a></li>
         
       </ul>
     </nav>
     
+    <button class="theme-toggle" id="themeToggle" aria-label="Đổi giao diện">🌓</button>
   </div>
+  <script>
+    (function(){
+      var saved = localStorage.getItem('theme');
+      if(saved){ document.documentElement.setAttribute('data-theme', saved); }
+      var btn = document.getElementById('themeToggle');
+      btn && btn.addEventListener('click', function(){
+        var current = document.documentElement.getAttribute('data-theme');
+        var next = current === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', next);
+        localStorage.setItem('theme', next);
+      });
+    })();
+  </script>
 </header> 
         <main id="content" class="site-main" role="main">
           

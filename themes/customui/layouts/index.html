@@ -1,0 +1,20 @@
+{{ define "main" }}
+<section class="home container">
+  <h1 class="report-title">INTERNSHIP REPORT</h1>
+
+  <section class="student-info">
+    <h2>Student Information:</h2>
+    <dl class="info-list">
+      <dt>Full Name:</dt><dd>{{ with .Site.Params.student.fullName }}{{ . }}{{ end }}</dd>
+      <dt>Phone Number:</dt><dd>{{ with .Site.Params.student.phone }}{{ . }}{{ end }}</dd>
+      <dt>Email:</dt><dd>{{ with .Site.Params.student.email }}<a href="mailto:{{ . }}">{{ . }}</a>{{ end }}</dd>
+      <dt>University:</dt><dd>{{ with .Site.Params.student.university }}{{ . }}{{ end }}</dd>
+      <dt>Major:</dt><dd>{{ with .Site.Params.student.major }}{{ . }}{{ end }}</dd>
+      <dt>Class:</dt><dd>{{ with .Site.Params.student.class }}{{ . }}{{ end }}</dd>
+      <dt>Internship Company:</dt><dd>{{ with .Site.Params.student.company }}{{ . }}{{ end }}</dd>
+      <dt>Internship Position:</dt><dd>{{ with .Site.Params.student.position }}{{ . }}{{ end }}</dd>
+      <dt>Internship Duration:</dt><dd>{{ with .Site.Params.student.duration }}{{ . }}{{ end }}</dd>
+    </dl>
+  </section>
+</section>
+{{ end }} 
